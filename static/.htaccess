@@ -1,9 +1,9 @@
 RewriteEngine On
 
-# Une seule adresse : https://www.lecoforgeduweb.fr (HTTPS et www en une seule redirection)
+# Une seule adresse : https://lecoforgeduweb.fr (HTTPS et sans www, en une seule redirection)
 RewriteCond %{HTTPS} off [OR]
-RewriteCond %{HTTP_HOST} ^lecoforgeduweb\.fr$ [NC]
-RewriteRule ^ https://www.lecoforgeduweb.fr%{REQUEST_URI} [L,R=301]
+RewriteCond %{HTTP_HOST} ^www\.lecoforgeduweb\.fr$ [NC]
+RewriteRule ^ https://lecoforgeduweb.fr%{REQUEST_URI} [L,R=301]
 
 <FilesMatch "\.php$">
   Order allow,deny

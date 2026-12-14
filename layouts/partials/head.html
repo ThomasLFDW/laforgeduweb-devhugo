@@ -51,7 +51,7 @@
 {{ end }}
 
 {{ if .IsHome }}
-{{ $site := "https://www.lecoforgeduweb.fr/" }}
+{{ $site := "https://lecoforgeduweb.fr/" }}
 {{ $sameAs := slice
     "https://www.linkedin.com/in/thomas-dufoss%C3%A9-michelangeli"
     "https://github.com/ThomasLFDW"
@@ -115,7 +115,7 @@
 }}
 <script type="application/ld+json">{{ dict "@context" "https://schema.org" "@graph" $graph | jsonify | safeJS }}</script>
 {{ else }}
-{{ $site := "https://www.lecoforgeduweb.fr/" }}
+{{ $site := "https://lecoforgeduweb.fr/" }}
 {{ $crumbs := slice (dict "@type" "ListItem" "position" 1 "name" "Accueil" "item" $site) }}
 {{ with .Parent }}{{ if not .IsHome }}
     {{ $crumbs = $crumbs | append (dict "@type" "ListItem" "position" 2 "name" (.Params.short | default .Title) "item" .Permalink) }}
